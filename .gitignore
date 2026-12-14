@@ -236,3 +236,7 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/java,c,intellij,windows,linux
+### Build output ###
+build/
+.gradle/
+**/app/bin/

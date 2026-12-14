@@ -911,9 +911,3 @@ A partir da análise das ordens obtidas para cada filtro projetado, foi possíve
 Já entre os filtros do tipo IIR, a estrutura Elíptica foi a que apresentou a menor ordem, mantendo-se em 6 para todas as três componentes analisadas. O Chebyshev e o Butterworth, exigiram ordens maiores (8 e 12, respectivamente) para conseguir realizar a filtragem das faixas de frequência analisadas.
 
 De forma geral, os filtros IIR mostraram-se mais eficientes em termos de ordem quando comparados aos FIR, o que já era esperado devido à presença de polos em sua função de transferência.
-
-#pagebreak()
-
-= Teste
-== Teste
-=== teste
