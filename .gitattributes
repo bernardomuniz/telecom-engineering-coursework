@@ -1,3 +1,6 @@
 # Reports are documentation, not source code
 *.typ linguist-documentation
 *.pdf linguist-documentation
+
+# ModelSim simulation scripts are Tcl, not Stata
+*.do linguist-language=Tcl
