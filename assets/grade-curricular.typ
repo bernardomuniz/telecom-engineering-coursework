@@ -2,7 +2,7 @@
 // Gerar a imagem: typst compile --format png --ppi 200 grade-curricular.typ
 
 #set page(width: auto, height: auto, margin: 20pt, fill: rgb("#1b1b1b"))
-#set text(font: ("Segoe UI", "Arial"), size: 8.5pt, weight: "bold", lang: "pt")
+#set text(font: "Arial", size: 8.5pt, weight: "bold", lang: "pt")
 
 // Categorias (cor, nome na legenda)
 #let cat = (
