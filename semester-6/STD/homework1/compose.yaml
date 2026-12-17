@@ -1,0 +1,11 @@
+services:
+  gestor:
+    build: gerenciador-atualizacoes/
+    volumes:
+      - ./gerenciador-atualizacoes/app/build/install/app:/aplicacao
+  iot:
+    build: dispositivo-iot/
+    environment:
+      - VERSAO=$VERSAO
+    volumes:
+      - ./dispositivo-iot/app/build/install/app:/aplicacao

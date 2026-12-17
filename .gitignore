@@ -240,3 +240,5 @@ $RECYCLE.BIN/
 build/
 .gradle/
 **/app/bin/
+
+.vscode
